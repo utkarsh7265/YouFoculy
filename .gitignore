@@ -1,0 +1,12 @@
+# Ignore the zip package
+YouFoculy.zip
+
+# Ignore OS-generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Ignore editor-specific files
+.vscode/
+.idea/
+*.swp

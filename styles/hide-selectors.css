@@ -1,0 +1,52 @@
+/* This file contains the common css selectors to toggle with extensions that will hide the various sections on YouTube. */
+
+/* Basic helper class - extension will toggle these on <html> or body */
+/* Basic helper class - extension will toggle these on <html> or body */
+.ft-hide-shorts ytd-rich-item-renderer:has(a[href*="/shorts"]),
+.ft-hide-shorts ytd-rich-grid-renderer ytd-item-section-renderer ytd-rich-grid-row:has(a[href*="/shorts"]),
+.ft-hide-shorts ytd-rich-section-renderer:has(a[href*="/shorts"]) {
+  display: none !important;
+}
+
+.ft-hide-related #related,
+.ft-hide-related ytd-watch-next-secondary-results-renderer,
+.ft-hide-related ytd-compact-autoplay-renderer,
+.ft-hide-related ytd-compact-video-renderer {
+  display: none !important;
+}
+
+.ft-hide-comments #comments,
+.ft-hide-comments tp-yt-paper-button#more-replies,
+.ft-hide-comments #secondary ytd-comments-paid-feedback-renderer {
+  display: none !important;
+}
+
+/* hide common ad containers */
+.ft-hide-ads .ytp-ad-module,
+.ft-hide-ads .video-ads,
+.ft-hide-ads ytd-player-legacy-desktop-watch-ads-renderer,
+.ft-hide-ads ytd-display-ad-renderer,
+.ft-hide-ads ytd-banner-promo-renderer {
+  display: none !important;
+}
+
+/* Remove Shorts shelf on channel homepage/inside channel */
+.ft-hide-shorts ytd-rich-shelf-renderer:has(a[href*="/shorts"]) {
+  display: none !important;
+}
+
+/* Focus Mode - Hides everything except the video player */
+.focus-mode-active #related,
+.focus-mode-active #comments,
+.focus-mode-active ytd-watch-next-secondary-results-renderer,
+.focus-mode-active ytd-compact-video-renderer,
+.focus-mode-active #secondary,
+.focus-mode-active #masthead-container {
+  display: none !important;
+}
+
+/* Ensure video player is centered/visible in focus mode if needed */
+.focus-mode-active #primary {
+  margin: 0 auto !important;
+  max-width: 100% !important;
+}
