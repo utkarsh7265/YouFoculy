@@ -11,7 +11,6 @@
   },
   "permissions": [
     "storage",
-    "scripting",
     "activeTab"
   ],
   "host_permissions": [
@@ -31,9 +30,16 @@
   },
   "content_scripts": [
     {
-      "matches": ["*://*.youtube.com/*", "*://youtube.com/*"],
-      "js": ["content.js"],
-      "css": ["styles/hide-selectors.css"],
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles/hide-selectors.css"
+      ],
       "run_at": "document_idle"
     }
   ],
