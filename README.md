@@ -19,8 +19,3 @@ YouFoculy is a Chrome extension that declutters YouTube: hides Shorts, recommend
 - It requires `chrome.storage` and runs only on `youtube.com`.
 - No external servers are contacted, and no data is collected beyond sync settings (stored with `chrome.storage.sync`).
 - YouTube changes its DOM frequently; the extension uses MutationObserver to react, but occasional updates to selectors may be needed.
-
-## Contributing / extending
-- Add a simple analytics-free usage counter (stored locally) for internal insights.
-- Add keyboard shortcuts via `commands` in `manifest.json`.
-- Add a whitelist / site-specific settings.
